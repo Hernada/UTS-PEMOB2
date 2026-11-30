@@ -1,0 +1,78 @@
+import '../domain/manhwa.dart';
+
+String _cover(String fileName) => 'assets/$fileName';
+
+final List<Manhwa> dummyManhwa = [
+  Manhwa(
+    id: 1,
+    title: 'Shadow Monarch Reborn',
+    genre: 'Action',
+    status: ManhwaStatus.ongoing,
+    rating: 4.9,
+    chapters: 212,
+    cover: _cover('Shadow-Monarch-Reborn.png'),
+  ),
+  Manhwa(
+    id: 2,
+    title: 'Tower of Eternity',
+    genre: 'Fantasy',
+    status: ManhwaStatus.ongoing,
+    rating: 4.8,
+    chapters: 540,
+    cover: _cover('Tower-of-Eternity.png'),
+  ),
+  Manhwa(
+    id: 3,
+    title: 'Crimson Academy',
+    genre: 'Action',
+    status: ManhwaStatus.completed,
+    rating: 4.6,
+    chapters: 148,
+    cover: _cover('Crimson-Academy.png'),
+  ),
+  Manhwa(
+    id: 4,
+    title: 'Moonlit Contract',
+    genre: 'Romance',
+    status: ManhwaStatus.ongoing,
+    rating: 4.7,
+    chapters: 96,
+    cover: _cover('Moonlit-Contract.png'),
+  ),
+  Manhwa(
+    id: 5,
+    title: 'The Last Dungeon Chef',
+    genre: 'Fantasy',
+    status: ManhwaStatus.completed,
+    rating: 4.5,
+    chapters: 120,
+    cover: _cover('The-Last-Dungeon-Chef.png'),
+  ),
+  Manhwa(
+    id: 6,
+    title: 'Midnight Apartment 404',
+    genre: 'Horror',
+    status: ManhwaStatus.ongoing,
+    rating: 4.3,
+    chapters: 77,
+    cover: _cover('Midnight-Apartement-404.png'),
+  ),
+  Manhwa(
+    id: 7,
+    title: 'Heart Switch',
+    genre: 'Romance',
+    status: ManhwaStatus.completed,
+    rating: 4.2,
+    chapters: 85,
+    cover: _cover('Heart-Switch.png'),
+  ),
+  Manhwa(
+    id: 8,
+    title: 'Lazy Hero Academy',
+    genre: 'Comedy',
+    status: ManhwaStatus.ongoing,
+    rating: 4.5,
+    chapters: 134,
+    cover: _cover('Lazy-Hero-Academy.png'),
+  ),
+];
